@@ -1,0 +1,1 @@
+# galaxy10-arayuz
