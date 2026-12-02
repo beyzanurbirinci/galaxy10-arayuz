@@ -1,0 +1,57 @@
+{
+  "sinif_adlari": [
+    "Bozulmuş",
+    "Birleşen",
+    "Yuvarlak düz",
+    "Ara-yuvarlak düz",
+    "Puro şekilli",
+    "Çubuklu sarmal",
+    "Çubuksuz sıkı sarmal",
+    "Çubuksuz gevşek sarmal",
+    "Yandan, şişkinliksiz",
+    "Yandan, şişkinlikli"
+  ],
+  "toplam_sayilar": [
+    1081,
+    1853,
+    2645,
+    2027,
+    334,
+    2043,
+    1829,
+    2628,
+    1423,
+    1873
+  ],
+  "egitim_sayilari": [
+    865,
+    1482,
+    2116,
+    1622,
+    267,
+    1634,
+    1463,
+    2102,
+    1139,
+    1498
+  ],
+  "sinif_agirliklari": [
+    1.6402,
+    0.9574,
+    0.6705,
+    0.8747,
+    5.3139,
+    0.8683,
+    0.9698,
+    0.675,
+    1.2457,
+    0.9471
+  ],
+  "goruntu_boyutu": 224,
+  "tohum": 42,
+  "set_boyutlari": {
+    "egitim": 14188,
+    "dogrulama": 1774,
+    "test": 1774
+  }
+}
